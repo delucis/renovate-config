@@ -10,6 +10,6 @@
 	"author": "delucis",
 	"packageManager": "pnpm@11.29.0",
 	"devDependencies": {
-		"renovate": "^45.1.1"
+		"renovate": "^45.1.2"
 	}
 }
