@@ -8,7 +8,7 @@
 		"test": "renovate-config-validator --strict default.json .github/renovate.json"
 	},
 	"author": "delucis",
-	"packageManager": "pnpm@11.29.0",
+	"packageManager": "pnpm@12.25.1",
 	"devDependencies": {
 		"renovate": "^45.3.2"
 	}
